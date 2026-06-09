@@ -1,0 +1,36 @@
+const mongoose = require('mongoose');
+const dotenv = require('dotenv');
+
+dotenv.config({ path: './.env' });
+
+const ProductSchema = new mongoose.Schema({}, { strict: false });
+const Product = mongoose.model('Product', ProductSchema);
+
+async function updateProduct() {
+    try {
+        await mongoose.connect(process.env.MONGO_URI);
+        console.log('MongoDB connected.');
+
+        const result = await Product.updateOne(
+            { id: 'ring-02' },
+            {
+                $set: {
+                    imageUrl: '/image/Sparkling AD Band 3.png',
+                    detailImages: [
+                        '/image/Sparkling AD Band 1.png',
+                        '/image/Sparkling AD Band 2.png',
+                        '/image/Sparkling AD Band 3.png'
+                    ]
+                }
+            }
+        );
+        console.log('Update result:', result);
+
+    } catch (err) {
+        console.error(err);
+    } finally {
+        process.exit(0);
+    }
+}
+
+updateProduct();

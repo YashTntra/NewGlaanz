@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "69aa69205eec64a8f70e7e71",
+    "id": "neck-04",
+    "name": "Jaipur Meenakari Set",
+    "category": "Necklaces",
+    "price": 3100,
+    "description": "Hand-painted enamel work.",
+    "imageUrl": "/image/Jaipur Meenakari Set 1.png",
+    "isBestseller": false,
+    "occasion": "All",
+    "stock_quantity": 3,
+    "__v": 0,
+    "createdAt": "2026-03-06T05:41:52.751Z",
+    "updatedAt": "2026-03-06T05:41:52.751Z",
+    "detailImages": [
+      "/image/Jaipur Meenakari Set 2.png"
+    ]
+  },
+  {
+    "_id": "69aa69205eec64a8f70e7e7e",
+    "id": "kun-03",
+    "name": "Meenakari Kundan Studs",
+    "category": "Kundan",
+    "price": 4800,
+    "description": "A reversible masterpiece featuring hand-painted Meenakari enamel on one side and premium Kundan work on the other.",
+    "imageUrl": "https://i.ytimg.com/vi/3MmNWiruQvk/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCwX4bRzQ61euYxu4etOMYX6uyZqg&usqp=CCk",
+    "isBestseller": false,
+    "occasion": "All",
+    "stock_quantity": 3,
+    "__v": 0,
+    "createdAt": "2026-03-06T05:41:52.751Z",
+    "updatedAt": "2026-03-06T05:41:52.751Z",
+    "detailImages": [
+      "/image/Meenakari Kundan Haar.png"
+    ]
+  }
+]

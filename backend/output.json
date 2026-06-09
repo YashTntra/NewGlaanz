@@ -1,0 +1,19 @@
+{
+  "_id": "69aa69205eec64a8f70e7e6e",
+  "id": "neck-01",
+  "name": "POLKI Necklaces",
+  "category": "Necklaces",
+  "price": 4599,
+  "description": "Inspired by Rajputana royalty.",
+  "imageUrl": "https://i.ytimg.com/vi/SQIOYE43sf4/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCxlotj-z3CtHcZ5Xjz6id8NXcyQQ&usqp=CCk",
+  "hoverImageUrl": "https://i.ytimg.com/vi/SQIOYE43sf4/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCxlotj-z3CtHcZ5Xjz6id8NXcyQQ&usqp=CCk",
+  "isBestseller": false,
+  "occasion": "All",
+  "stock_quantity": 12,
+  "__v": 0,
+  "createdAt": "2026-03-06T05:41:52.751Z",
+  "updatedAt": "2026-03-06T05:41:52.751Z",
+  "detailImages": [
+    "/image/POLKI Necklaces.png"
+  ]
+}

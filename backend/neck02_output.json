@@ -1,0 +1,18 @@
+{
+  "_id": "69aa69205eec64a8f70e7e6f",
+  "id": "neck-02",
+  "name": "Antique Peacock Rani Haar",
+  "category": "Necklaces",
+  "price": 3200,
+  "description": "Traditional long necklace featuring exquisite peacock motifs and an antique gold matte finish.",
+  "imageUrl": "/image/Antique Peacock Rani Haar 1.png",
+  "isBestseller": false,
+  "occasion": "All",
+  "stock_quantity": 5,
+  "__v": 0,
+  "createdAt": "2026-03-06T05:41:52.751Z",
+  "updatedAt": "2026-03-06T05:41:52.751Z",
+  "detailImages": [
+    "/image/Antique Peacock Rani Haar 2.png"
+  ]
+}
